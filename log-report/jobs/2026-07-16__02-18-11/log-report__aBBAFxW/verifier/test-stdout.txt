@@ -1,0 +1,106 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.14, pytest-8.4.1, pluggy-1.6.0
+rootdir: /tests
+plugins: json-ctrf-0.3.5
+collected 5 items
+
+../tests/test_outputs.py FFFFF                                           [100%]
+
+=================================== FAILURES ===================================
+_______________________________ test_valid_json ________________________________
+
+    def test_valid_json():
+        """Success criterion 1: The output must be valid JSON."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:15: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert OUTPUT.exists(), "out.json was not created"
+E       AssertionError: out.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/out.json').exists
+
+/tests/test_outputs.py:9: AssertionError
+_____________________________ test_required_fields _____________________________
+
+    def test_required_fields():
+        """Success criterion 2: The report contains total_requests, unique_ips, and top_path."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:21: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert OUTPUT.exists(), "out.json was not created"
+E       AssertionError: out.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/out.json').exists
+
+/tests/test_outputs.py:9: AssertionError
+_____________________________ test_integer_fields ______________________________
+
+    def test_integer_fields():
+        """Success criterion 3: total_requests and unique_ips are integers."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:30: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert OUTPUT.exists(), "out.json was not created"
+E       AssertionError: out.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/out.json').exists
+
+/tests/test_outputs.py:9: AssertionError
+______________________________ test_top_path_type ______________________________
+
+    def test_top_path_type():
+        """Success criterion 4: top_path is a string."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert OUTPUT.exists(), "out.json was not created"
+E       AssertionError: out.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/out.json').exists
+
+/tests/test_outputs.py:9: AssertionError
+____________________________ test_expected_summary _____________________________
+
+    def test_expected_summary():
+        """Success criterion 5: The report accurately summarizes access.log."""
+>       report = load_report()
+                 ^^^^^^^^^^^^^
+
+/tests/test_outputs.py:45: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+    def load_report():
+>       assert OUTPUT.exists(), "out.json was not created"
+E       AssertionError: out.json was not created
+E       assert False
+E        +  where False = exists()
+E        +    where exists = PosixPath('/app/out.json').exists
+
+/tests/test_outputs.py:9: AssertionError
+=========================== short test summary info ============================
+FAILED ../tests/test_outputs.py::test_valid_json - AssertionError: out.json w...
+FAILED ../tests/test_outputs.py::test_required_fields - AssertionError: out.j...
+FAILED ../tests/test_outputs.py::test_integer_fields - AssertionError: out.js...
+FAILED ../tests/test_outputs.py::test_top_path_type - AssertionError: out.jso...
+FAILED ../tests/test_outputs.py::test_expected_summary - AssertionError: out....
+============================== 5 failed in 0.08s ===============================

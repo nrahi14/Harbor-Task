@@ -1,0 +1,80 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 0,
+            "failed": 5,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1784148502.8861847,
+            "stop": 1784148502.9542015
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_valid_json",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0009838650000801863,
+                "start": 1784148502.9119515,
+                "stop": 1784148502.9285097,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_valid_json():\n        \"\"\"Success criterion 1: The output must be valid JSON.\"\"\"\n>       report = load_report()\n                 ^^^^^^^^^^^^^\n\n/tests/test_outputs.py:15: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def load_report():\n>       assert OUTPUT.exists(), \"out.json was not created\"\nE       AssertionError: out.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/out.json').exists\n\n/tests/test_outputs.py:9: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_required_fields",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0008601200000271092,
+                "start": 1784148502.9288247,
+                "stop": 1784148502.9343088,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_required_fields():\n        \"\"\"Success criterion 2: The report contains total_requests, unique_ips, and top_path.\"\"\"\n>       report = load_report()\n                 ^^^^^^^^^^^^^\n\n/tests/test_outputs.py:21: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def load_report():\n>       assert OUTPUT.exists(), \"out.json was not created\"\nE       AssertionError: out.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/out.json').exists\n\n/tests/test_outputs.py:9: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_integer_fields",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0007685749999950531,
+                "start": 1784148502.9351885,
+                "stop": 1784148502.9407902,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_integer_fields():\n        \"\"\"Success criterion 3: total_requests and unique_ips are integers.\"\"\"\n>       report = load_report()\n                 ^^^^^^^^^^^^^\n\n/tests/test_outputs.py:30: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def load_report():\n>       assert OUTPUT.exists(), \"out.json was not created\"\nE       AssertionError: out.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/out.json').exists\n\n/tests/test_outputs.py:9: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_top_path_type",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0005306649999852198,
+                "start": 1784148502.9410305,
+                "stop": 1784148502.9461367,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_top_path_type():\n        \"\"\"Success criterion 4: top_path is a string.\"\"\"\n>       report = load_report()\n                 ^^^^^^^^^^^^^\n\n/tests/test_outputs.py:38: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def load_report():\n>       assert OUTPUT.exists(), \"out.json was not created\"\nE       AssertionError: out.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/out.json').exists\n\n/tests/test_outputs.py:9: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_expected_summary",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.000914350000016384,
+                "start": 1784148502.9463923,
+                "stop": 1784148502.9514081,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_expected_summary():\n        \"\"\"Success criterion 5: The report accurately summarizes access.log.\"\"\"\n>       report = load_report()\n                 ^^^^^^^^^^^^^\n\n/tests/test_outputs.py:45: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\n    def load_report():\n>       assert OUTPUT.exists(), \"out.json was not created\"\nE       AssertionError: out.json was not created\nE       assert False\nE        +  where False = exists()\nE        +    where exists = PosixPath('/app/out.json').exists\n\n/tests/test_outputs.py:9: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
